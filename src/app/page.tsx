@@ -3,7 +3,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
-import { TrendingUpIcon, BarChartIcon, DollarSignIcon, Zap, BrainCircuit, ShieldCheck, Users, Settings, BookOpen, Info } from 'lucide-react'; // Added Users, Settings, BookOpen, Info
+import { TrendingUpIcon, BarChartIcon, DollarSignIcon, Zap, BrainCircuit, ShieldCheck, Users, Settings, BookOpen, Info, Brain } from 'lucide-react'; // Added Brain for AI Predictions link
 
 export default function LandingPage() {
   return (
@@ -16,6 +16,12 @@ export default function LandingPage() {
             <span>LankaForecaster</span>
           </Link>
           <nav className="flex items-center gap-1 md:gap-2">
+            <Link href="/ai-predictions" passHref>
+              <Button variant="ghost" size="sm" className="text-muted-foreground hover:text-primary px-2 md:px-3">AI Predictions</Button>
+            </Link>
+            <Link href="/dashboard" passHref>
+              <Button variant="ghost" size="sm" className="text-muted-foreground hover:text-primary px-2 md:px-3">Dashboard</Button>
+            </Link>
             <Link href="#solutions" passHref>
               <Button variant="ghost" size="sm" className="text-muted-foreground hover:text-primary px-2 md:px-3">Solutions</Button>
             </Link>
@@ -31,7 +37,7 @@ export default function LandingPage() {
             <Link href="/login" passHref>
               <Button variant="ghost" size="sm" className="text-muted-foreground hover:text-primary px-2 md:px-3">Login</Button>
             </Link>
-            <Link href="/signup" passHref> {/* Assuming signup page still desired, or change to a demo link */}
+            <Link href="/signup" passHref> 
               <Button size="sm" className="bg-primary text-primary-foreground hover:bg-primary/90 ml-2">Book a Demo</Button>
             </Link>
           </nav>
@@ -51,7 +57,7 @@ export default function LandingPage() {
               Navigate market dynamics, optimize strategies, and drive sustainable growth with LankaForecaster.
             </p>
             <div className="flex justify-center items-center gap-4">
-              <Link href="/signup" passHref> {/* Assuming signup or direct to a demo request form */}
+              <Link href="/signup" passHref> 
                 <Button size="lg" className="bg-primary text-primary-foreground hover:bg-primary/90 shadow-lg hover:shadow-primary/50 transition-shadow">
                   Book a Demo
                 </Button>
